@@ -8,11 +8,19 @@ on:
 permissions:
   contents: read
   copilot-requests: write
-engine: claude
-model: copilot/claude-sonnet-5.5
+engine:
+  id: claude
+  bare: true
+  harness:
+    max-retries: 0
+model: copilot/claude-haiku-4.5
 max-ai-credits: 50
 max-turns: 8
 timeout-minutes: 10
+sandbox:
+  agent:
+    id: awf
+    model-fallback: false
 network:
   allowed: []
 tools:
